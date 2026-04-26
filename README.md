@@ -71,3 +71,14 @@ export default defineConfig([
   },
 ])
 ```
+// =========================
+// PROJECT SCHEMA
+// =========================
+
+// Auth.tsx → AuthService → localStorage → App.tsx
+
+// Editor.tsx → SessionTracker → App.tsx
+
+// App.tsx → AnalysisEngine → AnalysisDashboard
+
+// App.tsx → SessionService → SessionHistory
